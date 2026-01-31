@@ -1,0 +1,59 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+  
+}
+div{
+  height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("./images/BG.png");
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    background-color: #2148C0;
+    color: white;
+    width: 100%;
+}
+
+form{
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: auto;
+}
+@media (max-width: 600px) {
+    form {
+        width: 90%;
+        padding: 80px 40px;
+        gap: 15px;
+    }
+    
+}
+input {
+    background-color: transparent;
+    border: 1px solid white;
+    outline: none;
+    padding: 5px;
+    border-radius: 4px;
+    color: white;
+}
+
+button{
+    width: 100%;
+    padding: 5px;
+    border: none;
+        border-radius: 4px;
+}
+ ::placeholder{
+    color: white;
+ }
